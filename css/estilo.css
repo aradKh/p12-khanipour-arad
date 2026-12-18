@@ -1,0 +1,15 @@
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #1d2733;
+  background: #fbfaf7;
+}
+h1 { color: #9b2c1c; line-height: 1.15; }
+a { color: #1d5d8c; }
+.entradas { list-style: none; padding: 0; }
+.entradas li { padding: 0.4rem 0; border-bottom: 1px solid #e2ddd3; }
+time { color: #6b7380; font-size: 0.9rem; margin-right: 0.5rem; }
+img { max-width: 100%; height: auto; }

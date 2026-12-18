@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Navidad en el homelab</title>
+    <link>https://aradkh.github.io/p12-khanipour-arad/</link>
+    <description>Diario de un estudiante de ASIR que monta un servidor casero durante las vacaciones.</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 18 Dec 2026 16:10:00 +0100</lastBuildDate>
+    <atom:link href="https://aradkh.github.io/p12-khanipour-arad/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Qué es un homelab y qué voy a montar</title>
+      <link>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-18-que-es-homelab.html</link>
+      <guid>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-18-que-es-homelab.html</guid>
+      <pubDate>Fri, 18 Dec 2026 16:10:00 +0100</pubDate>
+      <description>Un laboratorio casero para practicar lo de clase, y el plan para estas vacaciones.</description>
+    </item>
+    <item>
+      <title>Hola: empieza el diario del homelab</title>
+      <link>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-18-hola.html</link>
+      <guid>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-18-hola.html</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0100</pubDate>
+      <description>Presentación del blog: un servidor casero montado paso a paso durante la Navidad.</description>
+    </item>
+  </channel>
+</rss>
