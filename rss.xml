@@ -5,8 +5,15 @@
     <link>https://aradkh.github.io/p12-khanipour-arad/</link>
     <description>Diario de un estudiante de ASIR que monta un servidor casero durante las vacaciones.</description>
     <language>es-es</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:05:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0100</lastBuildDate>
     <atom:link href="https://aradkh.github.io/p12-khanipour-arad/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Elijo el equipo y descargo Linux</title>
+      <link>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-30-elijo-el-equipo.html</link>
+      <guid>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-30-elijo-el-equipo.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Elijo el equipo viejo para el homelab y preparo el USB con Ubuntu Server.</description>
+    </item>
     <item>
       <title>Qué es un homelab y qué voy a montar</title>
       <link>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-28-que-es-un-homelab.html</link>

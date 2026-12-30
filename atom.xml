@@ -3,12 +3,20 @@
   <id>https://aradkh.github.io/p12-khanipour-arad/</id>
   <title>Navidad en el homelab</title>
   <subtitle>Diario de un estudiante de ASIR que monta un servidor casero durante las vacaciones.</subtitle>
-  <updated>2026-12-28T17:05:00+01:00</updated>
+  <updated>2026-12-30T12:00:00+01:00</updated>
   <author>
     <name>Arad</name>
   </author>
   <link href="https://aradkh.github.io/p12-khanipour-arad/" rel="alternate" type="text/html"/>
   <link href="https://aradkh.github.io/p12-khanipour-arad/atom.xml" rel="self" type="application/atom+xml"/>
+  <entry>
+    <id>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-30-elijo-el-equipo.html</id>
+    <title>Elijo el equipo y descargo Linux</title>
+    <updated>2026-12-30T12:00:00+01:00</updated>
+    <link href="https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-30-elijo-el-equipo.html"/>
+    <published>2026-12-30T12:00:00+01:00</published>
+    <summary>Elijo el equipo viejo para el homelab y preparo el USB con Ubuntu Server.</summary>
+  </entry>
   <entry>
     <id>https://aradkh.github.io/p12-khanipour-arad/entradas/2026-12-28-que-es-un-homelab.html</id>
     <title>Qué es un homelab y qué voy a montar</title>
