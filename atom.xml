@@ -3,12 +3,20 @@
   <id>https://aradkh.github.io/p12-khanipour-arad/</id>
   <title>Navidad en el homelab</title>
   <subtitle>Diario de un estudiante de ASIR que monta un servidor casero durante las vacaciones.</subtitle>
-  <updated>2027-01-01T12:00:00+01:00</updated>
+  <updated>2027-01-02T12:00:00+01:00</updated>
   <author>
     <name>Arad</name>
   </author>
   <link href="https://aradkh.github.io/p12-khanipour-arad/" rel="alternate" type="text/html"/>
   <link href="https://aradkh.github.io/p12-khanipour-arad/atom.xml" rel="self" type="application/atom+xml"/>
+  <entry>
+    <id>https://aradkh.github.io/p12-khanipour-arad/entradas/2027-01-02-servidor-web-nginx.html</id>
+    <title>Un servidor web con nginx</title>
+    <updated>2027-01-02T12:00:00+01:00</updated>
+    <link href="https://aradkh.github.io/p12-khanipour-arad/entradas/2027-01-02-servidor-web-nginx.html"/>
+    <published>2027-01-02T12:00:00+01:00</published>
+    <summary>Instalo nginx en el homelab y compruebo que la página de bienvenida funciona.</summary>
+  </entry>
   <entry>
     <id>https://aradkh.github.io/p12-khanipour-arad/entradas/2027-01-01-instalo-ubuntu-server.html</id>
     <title>Instalo Ubuntu Server</title>
